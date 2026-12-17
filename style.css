@@ -47,7 +47,7 @@ header .sync { color: var(--dim); font-size: 13px; flex: 1; text-align: right; }
 .list.end::after { content: ""; display: block; height: 3px; background: var(--accent); border-radius: 2px; }
 .ghost { position: fixed; z-index: 9; pointer-events: none; margin: 0; opacity: .8; box-shadow: 0 10px 28px #0009; left: 0; top: 0; }
 .f-quiz { --f: #facc15; } .f-fix { --f: #fb7185; } .f-natural { --f: #34d399; }
-.f-listen { --f: #38bdf8; } .f-pronounce { --f: #c4a1ff; } .f-pair { --f: #fb923c; }
+.f-listen { --f: #38bdf8; } .f-pronounce { --f: #c4a1ff; } .f-pair { --f: #fb923c; } .f-skit { --f: #a3e635; } .f-blank { --f: #f97316; }
 
 dialog { width: min(560px, 100%); max-width: 100%; max-height: 92dvh; border: 1px solid var(--line); border-radius: 14px; padding: 0; background: var(--panel); color: var(--text); }
 dialog::backdrop { background: #020617b8; }
